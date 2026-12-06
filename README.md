@@ -1,5 +1,5 @@
 # Fast-and-Illustrative-Machine-learning-using-the-Quantum-Fourier-Transform
-## Code for published paper https://www.jove.com/t/71322 (Video Coming Soon)
+## https://www.jove.com/t/71322 (Video Coming Soon) 
 This protocol describes a Quantum Fourier Transform (QFT)-based computational
 method for analyzing multidimensional datasets and predicting dependent variables
 without using neural networks or iterative parameter optimization. Classical numerical
